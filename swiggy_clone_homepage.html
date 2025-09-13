@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Bus Tracker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #f4f6f9;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #007bff, #00c6ff);
+      color: white;
+      padding: 20px 50px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2rem;
+      font-weight: 600;
+    }
+    header p {
+      font-size: 1rem;
+      margin-top: 5px;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px;
+      background: white;
+    }
+    .hero-text {
+      max-width: 50%;
+    }
+    .hero-text h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+    .hero-text p {
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+    .hero-text button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    .hero-text button:hover {
+      background: #0056b3;
+    }
+    .hero img {
+      max-width: 45%;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    .features {
+      padding: 60px 50px;
+      text-align: center;
+    }
+    .features h2 {
+      margin-bottom: 30px;
+      font-size: 1.8rem;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .feature {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .feature:hover {
+      transform: translateY(-5px);
+    }
+    .feature img {
+      width: 80px;
+      margin-bottom: 15px;
+    }
+    .feature h3 {
+      margin-bottom: 10px;
+    }
+    footer {
+      background: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🚍 Smart Bus Tracker</h1>
+    <p>Track your local and district buses in real-time</p>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Real-time Bus Tracking</h2>
+      <p>Know exactly when your bus will arrive at your stop. Track local and district buses with live GPS updates and smart predictions.</p>
+      <button>Start Tracking</button>
+    </div>
+    <img src="c:\Users\Mithunsagar M\Pictures\bus1.png" alt="Bus Image">
+  </section>
+
+  <section class="features">
+    <h2>Why Choose Our Bus Tracker?</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/3063/3063828.png" alt="GPS Icon">
+        <h3>Live GPS Tracking</h3>
+        <p>Track buses in real-time with accurate GPS integration.</p>
+      </div>
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/1161/1161388.png" alt="Clock Icon">
+        <h3>Smart Predictions</h3>
+        <p>Get exact arrival times based on traffic and bus speed.</p>
+      </div>
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="Map Icon">
+        <h3>District-Wide Coverage</h3>
+        <p>Track buses not just locally but also district by district.</p>
+      </div>
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="User Icon">
+        <h3>User Friendly</h3>
+        <p>Clean and easy-to-use interface designed for everyone.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Smart Bus Tracker | Designed for Local & District Travel</p>
+  </footer>
+
+</body>
+</html>
